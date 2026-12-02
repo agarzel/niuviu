@@ -1,0 +1,46 @@
+{%- render 'niuviu-sl-assets' -%}
+{%- assign s = section.settings -%}
+<div class="nsl nsl--info">
+  <div class="nsl-body">
+    <div class="nsl-where">
+      {%- if s.where_label != blank -%}<p class="nsl-label">{{ s.where_label | escape }}</p>{%- endif -%}
+      <h2 class="nsl-where__title">{{ s.where_title_a | escape }} <em>{{ s.where_title_b | escape }}</em></h2>
+      {%- if s.where_text != blank -%}<p class="nsl-where__text">{{ s.where_text }}</p>{%- endif -%}
+    </div>
+    {%- if s.contest_show -%}
+      <div class="nsl-contest">
+        <div>
+          {%- if s.contest_label != blank -%}<p class="nsl-label">{{ s.contest_label | escape }}</p>{%- endif -%}
+          <h3 class="nsl-contest__title">{{ s.contest_title_a | escape }} <em>{{ s.contest_title_b | escape }}</em></h3>
+          {%- if s.contest_text != blank -%}<p class="nsl-contest__text">{{ s.contest_text }}</p>{%- endif -%}
+        </div>
+        {%- if s.contest_btn != blank -%}
+          <a class="nsl-btn" href="{{ s.contest_link | default: '/pages/konkurs' }}">{{ s.contest_btn | escape }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Seria limit.: gdzie kupić",
+  "tag": "div",
+  "class": "nsl-shopify-section",
+  "settings": [
+    { "type": "text", "id": "where_label", "label": "Etykieta", "default": "Gdzie kupić" },
+    { "type": "text", "id": "where_title_a", "label": "Tytuł", "default": "Tylko w" },
+    { "type": "text", "id": "where_title_b", "label": "Tytuł – kursywa", "default": "Biedronce" },
+    { "type": "inline_richtext", "id": "where_text", "label": "Tekst", "default": "Obie serie znajdziesz w sieci sklepów Biedronka od <strong>7.12 do 13.12</strong>. To edycja limitowana." },
+    { "type": "header", "content": "Konkurs" },
+    { "type": "checkbox", "id": "contest_show", "label": "Pokaż baner konkursu", "default": true, "info": "Po konkursie odznacz – reszta strony zostaje." },
+    { "type": "text", "id": "contest_label", "label": "Etykieta", "default": "Konkurs · 7–13.12.2026" },
+    { "type": "text", "id": "contest_title_a", "label": "Tytuł", "default": "Kup i wygraj" },
+    { "type": "text", "id": "contest_title_b", "label": "Tytuł – kursywa", "default": "szczotkę Dyson" },
+    { "type": "inline_richtext", "id": "contest_text", "label": "Tekst", "default": "Kup min. jeden produkt z serii Brązy lub Stylizacja w Biedronce, zachowaj paragon i wypełnij formularz. Do wygrania 4 szczotki stylizujące Dyson i vouchery do Biedronki." },
+    { "type": "text", "id": "contest_btn", "label": "Przycisk", "default": "Weź udział" },
+    { "type": "url", "id": "contest_link", "label": "Przycisk – link", "info": "Puste = /pages/konkurs" }
+  ],
+  "presets": [{ "name": "Seria limit.: gdzie kupić" }]
+}
+{% endschema %}

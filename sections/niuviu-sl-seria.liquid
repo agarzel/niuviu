@@ -1,0 +1,146 @@
+{%- render 'niuviu-sl-assets' -%}
+{%- liquid
+  assign s = section.settings
+  assign ingredients = s.ingredients | strip | newline_to_br | split: '<br />'
+  assign img_alt = s.title | append: ' – seria limitowana niuviu'
+-%}
+<div
+  class="nsl nsl--{{ s.variant }}{% if s.cut_top %} nsl--cut{% endif %}{% if s.cut_bottom %} nsl--room{% endif %}"
+  {% if s.anchor != blank %}id="{{ s.anchor | handleize }}"{% endif %}
+>
+  {%- if s.cut_top -%}<div class="nsl-cutline" aria-hidden="true"></div>{%- endif -%}
+  <div class="nsl-body">
+    {%- if s.intro_show -%}
+      <header class="nsl-intro">
+        {%- if s.intro_label != blank -%}<p class="nsl-label">{{ s.intro_label | escape }}</p>{%- endif -%}
+        <h1 class="nsl-h1">{{ s.intro_title_a | escape }} <em>{{ s.intro_title_b | escape }}</em></h1>
+        {%- if s.intro_text != blank -%}<p class="nsl-intro__text">{{ s.intro_text }}</p>{%- endif -%}
+        {%- if s.intro_badge != blank -%}<p class="nsl-badge">{{ s.intro_badge }}</p>{%- endif -%}
+        {%- if s.intro_links != blank -%}
+          <nav class="nsl-jump" aria-label="Serie">
+            {%- assign jumps = s.intro_links | strip | newline_to_br | split: '<br />' -%}
+            {%- for j in jumps -%}
+              {%- assign jp = j | split: '|' -%}
+              {%- assign j_name = jp[0] | strip -%}
+              {%- assign j_link = jp[1] | strip -%}
+              {%- if j_name != blank -%}
+                <a href="{{ j_link | default: '#' }}">{{ j_name | escape }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+              {%- endif -%}
+            {%- endfor -%}
+          </nav>
+        {%- endif -%}
+      </header>
+    {%- endif -%}
+
+    <section class="nsl-series{% if s.photo_right %} nsl-series--flip{% endif %}" aria-label="{{ s.title | escape }}">
+      <figure class="nsl-photo">
+        {%- if s.image != blank -%}
+          {{ s.image | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '500, 800, 1100, 1400', sizes: '(min-width: 990px) 45vw, 100vw', alt: img_alt, style: s.image_position }}
+        {%- elsif s.image_asset != blank -%}
+          <img src="{{ s.image_asset | asset_url }}" alt="{{ img_alt | escape }}" width="1200" height="1800" loading="lazy" style="object-position: {{ s.image_focus | default: '50% 40%' }}">
+        {%- endif -%}
+      </figure>
+      <div class="nsl-text">
+        {%- if s.label != blank -%}<p class="nsl-label">{{ s.label | escape }}</p>{%- endif -%}
+        <h2 class="nsl-h2">{{ s.title | escape }}</h2>
+        {%- if s.lead != blank -%}<p class="nsl-lead">{{ s.lead }}</p>{%- endif -%}
+        {%- if ingredients.size > 0 -%}
+          <ul class="nsl-ing" role="list">
+            {%- for row in ingredients -%}
+              {%- assign parts = row | split: '|' -%}
+              {%- assign i_name = parts[0] | strip -%}
+              {%- assign i_desc = parts[1] | strip -%}
+              {%- if i_name != blank -%}
+                <li><b>{{ i_name | escape }}</b>{%- if i_desc != blank -%}<span>{{ i_desc | escape }}</span>{%- endif -%}</li>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
+        {%- if s.scent != blank -%}<p class="nsl-scent">{{ s.scent | escape }}</p>{%- endif -%}
+      </div>
+    </section>
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="nsl-products">
+        {%- if s.products_title != blank -%}<h3 class="nsl-products__title">{{ s.products_title | escape }}</h3>{%- endif -%}
+        <ul class="nsl-products__grid" role="list">
+          {%- for block in section.blocks -%}
+            {%- assign b = block.settings -%}
+            <li class="nsl-prod" {{ block.shopify_attributes }}>
+              <a href="{{ b.link | default: '#' }}">
+                <span class="nsl-prod__img">
+                  {%- if b.image != blank -%}
+                    {{ b.image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '200px', alt: b.name }}
+                  {%- elsif b.image_asset != blank -%}
+                    <img src="{{ b.image_asset | asset_url }}" alt="{{ b.name | escape }}" loading="lazy" width="300" height="900">
+                  {%- endif -%}
+                </span>
+                <span class="nsl-prod__name">{{ b.name | escape }}</span>
+                {%- if b.desc != blank -%}<span class="nsl-prod__desc">{{ b.desc | escape }}</span>{%- endif -%}
+                <span class="nsl-prod__more">{{ s.more_text | default: 'Zobacz produkt' | escape }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Seria limitowana: seria",
+  "tag": "div",
+  "class": "nsl-shopify-section",
+  "settings": [
+    {
+      "type": "select", "id": "variant", "label": "Kolor sekcji", "default": "braz",
+      "options": [
+        { "value": "braz", "label": "Brązy – brązowy gradient" },
+        { "value": "styl", "label": "Stylizacja – czerwono-różowy gradient" }
+      ]
+    },
+    { "type": "checkbox", "id": "cut_top", "label": "Ukośne cięcie z białą linią u góry", "default": false, "info": "Włącz w drugiej sekcji (Stylizacja)." },
+    { "type": "checkbox", "id": "cut_bottom", "label": "Miejsce na cięcie na dole", "default": false, "info": "Włącz w pierwszej sekcji (Brązy), gdy pod nią jest sekcja z cięciem." },
+    { "type": "text", "id": "anchor", "label": "Kotwica (id sekcji)", "default": "brazy", "info": "Np. brazy – wtedy link #brazy przewija do tej sekcji." },
+    { "type": "header", "content": "Wstęp strony (tylko w pierwszej sekcji)" },
+    { "type": "checkbox", "id": "intro_show", "label": "Pokaż wstęp", "default": false },
+    { "type": "text", "id": "intro_label", "label": "Etykieta", "default": "Brązy × Stylizacja" },
+    { "type": "text", "id": "intro_title_a", "label": "Tytuł", "default": "seria" },
+    { "type": "text", "id": "intro_title_b", "label": "Tytuł – kursywa", "default": "limitowana" },
+    { "type": "inline_richtext", "id": "intro_text", "label": "Tekst", "default": "Dwie nowe serie niuviu: pielęgnacja dla brązowych włosów i&nbsp;stylizacja na każdą okazję." },
+    { "type": "inline_richtext", "id": "intro_badge", "label": "Plakietka", "default": "dostępne tylko w sieci sklepów <strong>Biedronka</strong> · 7–13.12" },
+    { "type": "textarea", "id": "intro_links", "label": "Skróty do serii", "default": "Brązy | #brazy\nStylizacja | #stylizacja", "info": "Jeden w linii: nazwa | link" },
+    { "type": "header", "content": "Seria" },
+    { "type": "text", "id": "label", "label": "Etykieta", "default": "Proteiny · Magda Banaś × niuviu" },
+    { "type": "text", "id": "title", "label": "Nazwa serii", "default": "Brązy" },
+    { "type": "inline_richtext", "id": "lead", "label": "Opis serii" },
+    { "type": "textarea", "id": "ingredients", "label": "Składniki", "info": "Jeden w linii: nazwa | działanie" },
+    { "type": "text", "id": "scent", "label": "Zapach", "default": "zapach musu czekoladowego" },
+    { "type": "header", "content": "Zdjęcie" },
+    { "type": "image_picker", "id": "image", "label": "Zdjęcie", "info": "Zastępuje zdjęcie domyślne. Najlepiej pionowe 4:5 lub 2:3." },
+    { "type": "text", "id": "image_asset", "label": "Zdjęcie domyślne (plik z motywu)", "default": "niuviu-sl-brazy.jpg" },
+    { "type": "text", "id": "image_focus", "label": "Kadr zdjęcia domyślnego", "default": "40% 45%", "info": "Punkt kadru: poziomo% pionowo%." },
+    { "type": "text", "id": "image_position", "label": "Kadr własnego zdjęcia (CSS)", "default": "object-position: 50% 40%" },
+    { "type": "checkbox", "id": "photo_right", "label": "Zdjęcie po prawej", "default": false },
+    { "type": "header", "content": "Produkty" },
+    { "type": "text", "id": "products_title", "label": "Nagłówek", "default": "W serii" },
+    { "type": "text", "id": "more_text", "label": "Tekst linku", "default": "Zobacz produkt" }
+  ],
+  "max_blocks": 6,
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Produkt",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Nazwa", "default": "Szampon do brązów" },
+        { "type": "text", "id": "desc", "label": "Krótki opis" },
+        { "type": "url", "id": "link", "label": "Link", "info": "Np. strona produktu /pages/szampon-do-brazow" },
+        { "type": "image_picker", "id": "image", "label": "Zdjęcie", "info": "Najlepiej PNG z przezroczystym tłem." },
+        { "type": "text", "id": "image_asset", "label": "Zdjęcie domyślne (plik z motywu)", "default": "niuviu-sl-szampon.png" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Seria limitowana: seria" }]
+}
+{% endschema %}
