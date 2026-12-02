@@ -12,12 +12,12 @@
     "hero": {
       "type": "niuviu-konkurs-hero",
       "settings": {
-        "badge": "Konkurs · 10–16 grudnia 2026",
+        "badge": "Konkurs · 10–20 grudnia 2026",
         "line1": "Wygraj",
         "line2": "szczotkę",
         "line3": "stylizującą",
         "line4": "Dyson",
-        "text": "Kup dowolny produkt z serii <strong>Stylizacja</strong> lub <strong>Brązy</strong> w Biedronce, wyślij zgłoszenie i zawalcz o szczotkę stylizującą Dyson oraz vouchery na zakupy.",
+        "text": "Kup dowolny produkt z serii <strong>Stylizacja</strong> lub <strong>Brązy</strong> w Biedronce w dniach <strong>10-16 grudnia</strong>, wyślij zgłoszenie i zawalcz o szczotkę stylizującą Dyson oraz vouchery na zakupy.",
         "btn1": "Wyślij zgłoszenie",
         "btn1_link": "#nvk-zgloszenie",
         "btn2": "Jak wziąć udział?",
@@ -61,7 +61,7 @@
           "settings": {
             "title": "Kup produkt",
             "text": "Kup min. jeden dowolny produkt z serii Stylizacja lub Brązy w sklepie Biedronka.",
-            "tag": "7–13.12.2026",
+            "tag": "10–16.12.2026",
             "icon": "cart"
           }
         },
@@ -79,7 +79,7 @@
           "settings": {
             "title": "Wyślij zgłoszenie",
             "text": "Wypełnij formularz, dodaj zdjęcie paragonu i odpowiedz na pytanie konkursowe.",
-            "tag": "do 13.12.2026",
+            "tag": "do 20.12.2026",
             "icon": "send"
           }
         }
@@ -119,7 +119,7 @@
         "s2_sub": "Produkty do stylizacji · zapach białej czekolady",
         "s2_items": "Krem wygładzający | /pages/krem-wygladzajacy\nSpray teksturyzujący | /pages/spray-teksturyzujacy\nLakier do włosów | /pages/lakier-do-wlosow",
         "s2_url": "",
-        "note": "Produkty kupisz w sklepach <strong>Biedronka</strong> · zakup musi zostać dokonany w dniach <strong>7–13.12.2026</strong>"
+        "note": "Produkty kupisz w sklepach <strong>Biedronka</strong> · zakup musi zostać dokonany w dniach <strong>10–16.12.2026</strong>"
       }
     },
     "formularz": {
@@ -145,7 +145,7 @@
         "pill": "✦ Krok 3 z 3 · ostatni",
         "title_a": "Wyślij",
         "title_b": "zgłoszenie",
-        "text": "Zgłoszenia przyjmujemy do <strong>13 grudnia 2026 r.</strong> Zachowaj oryginał paragonu — będzie potrzebny do weryfikacji.",
+        "text": "Zgłoszenia przyjmujemy do <strong>20 grudnia 2026 r.</strong> Zachowaj oryginał paragonu — będzie potrzebny do weryfikacji.",
         "f_name": "Imię i nazwisko",
         "f_name_ph": "Anna Kowalska",
         "f_email": "E-mail",
@@ -174,7 +174,7 @@
         "label": "Laureaci",
         "title_a": "Laureaci",
         "title_b": "konkursu",
-        "text": "Wyniki ogłosimy tutaj do <strong>21 grudnia 2026 r.</strong> — wszystkie nagrodzone osoby powiadomimy również e-mailem.",
+        "text": "Wyniki ogłosimy tutaj do <strong>28 grudnia 2026 r.</strong> — wszystkie nagrodzone osoby powiadomimy również e-mailem.",
         "status": "Wyniki wkrótce",
         "w1_title": "Szczotka stylizująca Dyson",
         "w1_count_label": "4 nagrody",
@@ -195,7 +195,7 @@
           "type": "faq",
           "settings": {
             "question": "Gdzie kupię produkty biorące udział w konkursie?",
-            "answer": "<p>W sklepach Biedronka. Liczy się zakup min. jednego produktu z serii Stylizacja lub Brązy w dniach 7–13 grudnia 2026 r.</p>",
+            "answer": "<p>W sklepach Biedronka. Liczy się zakup min. jednego produktu z serii Stylizacja lub Brązy w dniach 10–16 grudnia 2026 r.</p>",
             "open": true
           }
         },
@@ -203,7 +203,7 @@
           "type": "faq",
           "settings": {
             "question": "Czy mogę wysłać więcej niż jedno zgłoszenie?",
-            "answer": "<p>Tak! Tylko pamiętaj, że do każdego zgłoszenia potrzebny jest inny paragon spełniający warunki wzięcia udziału w konkursie.</p>",
+            "answer": "<p>Tak! Tylko pamiętaj, że do każdego zgłoszenia potrzebny jest inny paragon spełniający warunki wzięcia udziału w konkursie. Zgłoszenia można wysyłać do 20 grudnia.</p>",
             "open": false
           }
         },
@@ -219,7 +219,7 @@
           "type": "faq",
           "settings": {
             "question": "Kiedy i gdzie poznam wyniki?",
-            "answer": "<p>Wyniki ogłosimy na tej stronie do 21 grudnia 2026 r. Wszystkie nagrodzone osoby powiadomimy również e-mailem.</p>",
+            "answer": "<p>Wyniki ogłosimy na tej stronie do 28 grudnia 2026 r. Wszystkie nagrodzone osoby powiadomimy również e-mailem.</p>",
             "open": false
           }
         },
