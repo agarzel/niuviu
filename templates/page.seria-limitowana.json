@@ -55,7 +55,7 @@
         "intro_title_a": "seria",
         "intro_title_b": "limitowana",
         "intro_text": "Dwie nowe serie niuviu: pielęgnacja dla brązowych włosów i&nbsp;stylizacja na każdą okazję.",
-        "intro_badge": "dostępne tylko w sieci sklepów <strong>Biedronka</strong> · 7–13.12",
+        "intro_badge": "dostępne tylko w sieci sklepów <strong>Biedronka</strong> · 10–16.12",
         "intro_links": "Brązy | #brazy\nStylizacja | #stylizacja",
         "label": "Proteiny · Magda Banaś × niuviu",
         "title": "Brązy",
@@ -64,6 +64,7 @@
         "scent": "zapach musu czekoladowego",
         "image_asset": "niuviu-sl-brazy.jpg",
         "image_focus": "42% 42%",
+        "image_position": "object-position: 50% 40%",
         "photo_right": false,
         "products_title": "Seria Brązy",
         "more_text": "Zobacz produkt"
@@ -111,6 +112,12 @@
         "cut_bottom": false,
         "anchor": "stylizacja",
         "intro_show": false,
+        "intro_label": "Brązy × Stylizacja",
+        "intro_title_a": "seria",
+        "intro_title_b": "limitowana",
+        "intro_text": "Dwie nowe serie niuviu: pielęgnacja dla brązowych włosów i&nbsp;stylizacja na każdą okazję.",
+        "intro_badge": "dostępne tylko w sieci sklepów <strong>Biedronka</strong> · 7–13.12",
+        "intro_links": "Brązy | #brazy\nStylizacja | #stylizacja",
         "label": "Inulina · stylizacja",
         "title": "Stylizacja",
         "lead": "Trzy kosmetyki do stylizacji z&nbsp;inuliną: wygładź, dodaj objętości i&nbsp;utrwal fryzurę – bez sklejania i&nbsp;obciążania włosów.",
@@ -118,6 +125,7 @@
         "scent": "zapach białej czekolady",
         "image_asset": "niuviu-sl-stylizacja.jpg",
         "image_focus": "50% 52%",
+        "image_position": "object-position: 50% 40%",
         "photo_right": true,
         "products_title": "Seria Stylizacja",
         "more_text": "Zobacz produkt"
@@ -125,7 +133,19 @@
     },
     "info": {
       "type": "niuviu-sl-info",
-      "settings": {}
+      "settings": {
+        "where_label": "Gdzie kupić",
+        "where_title_a": "Tylko w",
+        "where_title_b": "Biedronce",
+        "where_text": "Obie serie znajdziesz w sieci sklepów Biedronka od <strong>10.12 do 16.12</strong>. To edycja limitowana.",
+        "contest_show": true,
+        "contest_label": "Konkurs · 10–20.12.2026",
+        "contest_title_a": "Kup i wygraj",
+        "contest_title_b": "szczotkę Dyson",
+        "contest_text": "Kup min. jeden produkt z serii Brązy lub Stylizacja w Biedronce w dniach <strong>10-16.12</strong>, zachowaj paragon i wypełnij formularz. Do wygrania 4 szczotki stylizujące Dyson i vouchery do Biedronki.",
+        "contest_btn": "Weź udział",
+        "contest_link": ""
+      }
     }
   },
   "order": [
