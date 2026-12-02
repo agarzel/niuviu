@@ -1,0 +1,136 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "brazy": {
+      "type": "niuviu-sl-seria",
+      "blocks": {
+        "produkt-1": {
+          "type": "product",
+          "settings": {
+            "name": "Szampon do brązów",
+            "desc": "300 ml · podkreślający kolor",
+            "link": "/pages/szampon-do-brazow",
+            "image_asset": "niuviu-sl-szampon.png"
+          }
+        },
+        "produkt-2": {
+          "type": "product",
+          "settings": {
+            "name": "Odżywka do brązów",
+            "desc": "300 ml · podkreślająca kolor",
+            "link": "/pages/odzywka-do-brazow",
+            "image_asset": "niuviu-sl-odzywka.png"
+          }
+        },
+        "produkt-3": {
+          "type": "product",
+          "settings": {
+            "name": "Spray termoochronny",
+            "desc": "150 ml · do włosów brązowych",
+            "link": "/pages/spray-termoochronny",
+            "image_asset": "niuviu-sl-spray-termo.png"
+          }
+        }
+      },
+      "block_order": [
+        "produkt-1",
+        "produkt-2",
+        "produkt-3"
+      ],
+      "settings": {
+        "variant": "braz",
+        "cut_top": false,
+        "cut_bottom": true,
+        "anchor": "brazy",
+        "intro_show": true,
+        "intro_label": "Brązy × Stylizacja",
+        "intro_title_a": "seria",
+        "intro_title_b": "limitowana",
+        "intro_text": "Dwie nowe serie niuviu: pielęgnacja dla brązowych włosów i&nbsp;stylizacja na każdą okazję.",
+        "intro_badge": "dostępne tylko w sieci sklepów <strong>Biedronka</strong> · 7–13.12",
+        "intro_links": "Brązy | #brazy\nStylizacja | #stylizacja",
+        "label": "Proteiny · Magda Banaś × niuviu",
+        "title": "Brązy",
+        "lead": "Pielęgnacja dla włosów brązowych z&nbsp;proteinami roślinnymi, henną i&nbsp;ekstraktem z&nbsp;orzecha włoskiego. Podkreśla głębię koloru, chroni go, a&nbsp;włosy zostawia miękkie i&nbsp;lśniące.",
+        "ingredients": "Ekstrakt z orzecha włoskiego | podkreśla głębię brązu\nHenna | odpowiada za blask i nasycenie koloru\nKompleks protein roślinnych | wzmacnia i chroni pasma\nFiltr UV | tarcza dla koloru",
+        "scent": "zapach musu czekoladowego",
+        "image_asset": "niuviu-sl-brazy.jpg",
+        "image_focus": "42% 42%",
+        "photo_right": false,
+        "products_title": "Seria Brązy",
+        "more_text": "Zobacz produkt"
+      }
+    },
+    "stylizacja": {
+      "type": "niuviu-sl-seria",
+      "blocks": {
+        "produkt-1": {
+          "type": "product",
+          "settings": {
+            "name": "Krem wygładzający",
+            "desc": "150 ml · z efektem tafli",
+            "link": "/pages/krem-wygladzajacy",
+            "image_asset": "niuviu-sl-krem.png"
+          }
+        },
+        "produkt-2": {
+          "type": "product",
+          "settings": {
+            "name": "Spray teksturyzujący",
+            "desc": "200 ml · zwiększający objętość",
+            "link": "/pages/spray-teksturyzujacy",
+            "image_asset": "niuviu-sl-spray-tekst.png"
+          }
+        },
+        "produkt-3": {
+          "type": "product",
+          "settings": {
+            "name": "Lakier do włosów",
+            "desc": "200 ml · mocno utrwalający",
+            "link": "/pages/lakier-do-wlosow",
+            "image_asset": "niuviu-sl-lakier.png"
+          }
+        }
+      },
+      "block_order": [
+        "produkt-1",
+        "produkt-2",
+        "produkt-3"
+      ],
+      "settings": {
+        "variant": "styl",
+        "cut_top": true,
+        "cut_bottom": false,
+        "anchor": "stylizacja",
+        "intro_show": false,
+        "label": "Inulina · stylizacja",
+        "title": "Stylizacja",
+        "lead": "Trzy kosmetyki do stylizacji z&nbsp;inuliną: wygładź, dodaj objętości i&nbsp;utrwal fryzurę – bez sklejania i&nbsp;obciążania włosów.",
+        "ingredients": "Inulina | nawilża, wygładza i ułatwia stylizację\nEstry jojoba i masło shea | wygładzają i chronią przed przesuszeniem\nKrzemionka | dodaje tekstury i objętości\nElastyczne polimery | utrwalają bez efektu sklejenia",
+        "scent": "zapach białej czekolady",
+        "image_asset": "niuviu-sl-stylizacja.jpg",
+        "image_focus": "50% 52%",
+        "photo_right": true,
+        "products_title": "Seria Stylizacja",
+        "more_text": "Zobacz produkt"
+      }
+    },
+    "info": {
+      "type": "niuviu-sl-info",
+      "settings": {}
+    }
+  },
+  "order": [
+    "brazy",
+    "stylizacja",
+    "info"
+  ]
+}
