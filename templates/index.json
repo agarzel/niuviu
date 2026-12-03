@@ -428,11 +428,10 @@
         "product_XjUJ3i",
         "product_mmbRjm"
       ],
-      "disabled": true,
       "name": "Seria limitowana",
       "settings": {
         "title": "Seria limitowana",
-        "text": "Produkty dostępne tylko w sieciach sklepów Biedronka",
+        "text": "Produkty dostępne tylko w sieciach sklepów Biedronka <strong>w dniach 10-16 grudnia</strong>",
         "desktop_layout": "grid3",
         "button": "zobacz produkt",
         "button_bg": "#ff337e",
