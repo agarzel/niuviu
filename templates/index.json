@@ -43,7 +43,7 @@
               "type": "link-slajdu",
               "name": "Link całego slajdu",
               "settings": {
-                "link": "/pages/konkurs",
+                "link": "shopify://pages/seria-limitowana",
                 "label": "Zobacz limitowaną serię",
                 "new_tab": false
               },
