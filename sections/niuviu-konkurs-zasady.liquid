@@ -25,7 +25,7 @@
         {%- if s.btn != blank -%}
           <a class="nvk-btn nvk-btn--pink" href="{{ s.btn_link | default: '#nvk-zgloszenie' }}">{{ s.btn | escape }} {% render 'niuviu-konkurs-icon', name: 'arrow' %}</a>
         {%- endif -%}
-        {%- if s.note != blank -%}<p>{{ s.note | escape }}</p>{%- endif -%}
+        {%- if s.note != blank -%}<p>{{ s.note }}</p>{%- endif -%}
       </div>
     </div>
   </section>
@@ -45,7 +45,7 @@
     { "type": "text", "id": "text", "label": "Opis", "default": "Trzy kroki i gotowe — całe zgłoszenie zajmie Ci kilka minut." },
     { "type": "text", "id": "btn", "label": "Przycisk", "default": "Wyślij zgłoszenie" },
     { "type": "text", "id": "btn_link", "label": "Przycisk – link", "default": "#nvk-zgloszenie" },
-    { "type": "text", "id": "note", "label": "Tekst obok przycisku", "default": "Szczegóły znajdziesz w regulaminie konkursu." }
+    { "type": "inline_richtext", "id": "note", "label": "Tekst obok przycisku", "default": "Szczegóły znajdziesz w regulaminie konkursu." }
   ],
   "blocks": [
     {
