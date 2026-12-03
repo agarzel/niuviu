@@ -252,9 +252,9 @@
       },
       "scheme-5": {
         "settings": {
-          "background": "#531003",
+          "background": "#32211C",
           "foreground_heading": "#e2c8f3",
-          "foreground": "#e2c8f3",
+          "foreground": "#F7F9FD",
           "primary": "#ffffff",
           "primary_hover": "#ffffff",
           "border": "#e2c8f3",
