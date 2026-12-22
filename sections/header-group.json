@@ -18,7 +18,7 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Przerwa świąteczna – zamówienia złożone w dniach 23.12.2026–06.01.2027 r. wyślemy od 07.01.2027 r. według kolejności ich złożenia. Do zobaczenia w Nowym Roku!",
+            "text": "<strong>Przerwa świąteczna</strong> – zamówienia złożone w dniach 23.12.2026–06.01.2027 r. wyślemy od 07.01.2027 r. według kolejności ich złożenia. <strong>Do zobaczenia w Nowym Roku!</strong>",
             "link": "",
             "font": "var(--font-body--family)",
             "font_size": "1.125rem",
