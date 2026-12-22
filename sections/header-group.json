@@ -17,12 +17,11 @@
         "announcement_MHUQgy": {
           "type": "_announcement",
           "name": "t:names.announcement",
-          "disabled": true,
           "settings": {
-            "text": "<strong>Darmowa dostawa</strong> od 119 zł!",
-            "link": "shopify://pages/kontakt",
+            "text": "Przerwa świąteczna Zamówienia złożone w dniach 23.12.2026–06.01.2027 r. wyślemy od 07.01.2027 r. według kolejności ich złożenia. Do zobaczenia w Nowym Roku!",
+            "link": "",
             "font": "var(--font-body--family)",
-            "font_size": "var(--font-size--body-sm)",
+            "font_size": "1.125rem",
             "weight": "",
             "letter_spacing": "normal",
             "case": "none"
@@ -32,6 +31,7 @@
         "announcement_UNyCWD": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "<strong>DARMOWA DOSTAWA OD 99 zł</strong>",
             "link": "shopify://collections/all",
