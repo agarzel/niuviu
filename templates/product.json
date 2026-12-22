@@ -68,6 +68,14 @@
             "padding-inline-end": 0
           },
           "blocks": {
+            "custom_liquid_czPDPE": {
+              "type": "custom-liquid",
+              "name": "t:names.custom_liquid",
+              "settings": {
+                "custom_liquid": "<div style=\"border:1px solid #d9b46a; background:#fff8e6; padding:12px 16px; border-radius:8px; margin:16px 0; font-size:0.95em; line-height:1.5;\">\n  <strong>🎄✨ Przerwa świąteczna</strong><br>\n  Zamówienia złożone w dniach 23.12.2026–06.01.2027 r. wyślemy od 07.01.2027 r. według kolejności ich złożenia. Do zobaczenia w Nowym Roku! 🎉\n</div>"
+              },
+              "blocks": {}
+            },
             "group_4we3XL": {
               "type": "group",
               "name": "Main information",
@@ -330,6 +338,7 @@
             }
           },
           "block_order": [
+            "custom_liquid_czPDPE",
             "group_4we3XL",
             "group_dTHcXb",
             "text_LbbLqQ"
